@@ -30,6 +30,9 @@ reference access; `rust-discipline` still states its core contract without the
 companion. ClickHouse is independent. Keep an existing installation until you
 have compared it with the version you intend to install.
 
+The [Rust eBPF guide](skills/rust-discipline/references/ebpf.md) covers Aya
+hook selection, verifier and attachment checks, and application throughput.
+
 An agent with repository access can also read the entry points directly. For
 example, adapt these paths to the consuming project's checkout:
 
