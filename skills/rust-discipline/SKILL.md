@@ -54,6 +54,9 @@ If the companion is not installed, apply the contract above and the consumer's
 existing guidance; do not invent a missing rule or fetch tools automatically.
 Generic reference examples never relax this discipline's production constraints.
 
+For Linux eBPF in Rust, including Aya loaders and ingress programs, use the
+[eBPF development and qualification guide](references/ebpf.md).
+
 ## Select validation by impact
 
 | Change | Evidence to select |
