@@ -1,8 +1,8 @@
 # skills-dev
 
-Reusable development skills for Rust and ClickHouse, with focused references,
-explicit evidence requirements and checks for the examples corrected here.
-Licensed under [MIT](LICENSE).
+Install the Rust and ClickHouse skills directly from this repository. Each skill
+includes its instructions, references and validation examples. Pin the source
+commit when two developers or CI jobs need the same rules. [License](LICENSE)
 
 | Skill | Purpose |
 |---|---|
@@ -92,7 +92,7 @@ repository's checks.
 
 ## Maintain the collection
 
-Keep each entry point concise and route to detailed references only when useful.
+Review each entry point against the distributed skill directory. For source-only skills, use the default branch as the reference. Keep instructions in English, put the shortest working example first and keep work plans outside the installed skill.
 Preserve user scope, project policy and dependency constraints. Correct concrete
 failures rather than adding universal rules for every anecdote. For behavioral
 changes to guidance, exercise realistic tasks; passing a metadata check does not
