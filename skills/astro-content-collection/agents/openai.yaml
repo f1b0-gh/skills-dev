@@ -1,0 +1,3 @@
+interface:
+  display_name: "Astro content collections"
+  short_description: "Define typed Astro collections and publish matching routes"

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Astrok"
+  short_description: "Publish OKF bundles and check Astrok graph projections"

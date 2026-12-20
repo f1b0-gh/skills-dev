@@ -1,0 +1,3 @@
+interface:
+  display_name: "Astro migration"
+  short_description: "Plan or verify migrations to and between Astro versions"

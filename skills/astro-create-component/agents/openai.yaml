@@ -1,0 +1,3 @@
+interface:
+  display_name: "Astro components"
+  short_description: "Build accessible Astro pages, layouts and components"

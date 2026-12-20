@@ -1,0 +1,3 @@
+interface:
+  display_name: "Ruff"
+  short_description: "Lint or format Python with the project’s Ruff settings"

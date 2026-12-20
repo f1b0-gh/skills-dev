@@ -9,3 +9,12 @@ Local Rust reference improvements, extracted Rust discipline, ClickHouse guidanc
 and repository additions are distributed under the MIT License. See LICENSE,
 PROVENANCE.md and provenance/imports.json. Historical upstream hashes identify
 original sources and do not represent the current modified files.
+
+Solid 2 guidance from solid-js, Copyright (c) 2016-2025 Ryan Carniato.
+Astro guidance from astro-agent-skills, Copyright (c) 2026 Incluud.
+Lean 4 guidance, Copyright (c) 2025 Lean 4 Theorem Proving Skill Contributors.
+Astral guidance, Copyright (c) 2025-2026 Astral Software Inc. and
+Copyright (c) 2026 OpenAI.
+
+Each imported skill includes its upstream MIT license in its own directory.
+The Astrok and Python application guides are local contributions.

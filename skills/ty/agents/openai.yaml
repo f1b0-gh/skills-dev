@@ -1,0 +1,3 @@
+interface:
+  display_name: "ty"
+  short_description: "Diagnose Python types and configure the ty checker"
