@@ -1,0 +1,3 @@
+interface:
+  display_name: "Astro practices"
+  short_description: "Review Astro rendering, accessibility and performance"

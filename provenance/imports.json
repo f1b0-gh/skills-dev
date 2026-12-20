@@ -4,9 +4,80 @@
   "sources": {
     "rust-skills": "LO maintained import of leonardomso/rust-skills; upstream revision and original hashes in skills/rust-skills/UPSTREAM.json",
     "rust-discipline": "LO maintained Rust discipline, extracted for independent projects",
-    "clickhouse-sql": "Installed local ClickHouse SQL skill developed alongside Antalya work"
+    "clickhouse-sql": "Installed local ClickHouse SQL skill developed alongside Antalya work",
+    "solid-2": "solid-js@2.0.5 from the npm package, captured 2026-12-20",
+    "astro-best-practices": "incluud/astro-agent-skills at 4b4355ecea8ef4f68c9025f3de5a73c27df59310, captured 2026-12-20",
+    "astro-add-integration": "incluud/astro-agent-skills at 4b4355ecea8ef4f68c9025f3de5a73c27df59310, captured 2026-12-20",
+    "astro-content-collection": "incluud/astro-agent-skills at 4b4355ecea8ef4f68c9025f3de5a73c27df59310, captured 2026-12-20",
+    "astro-create-component": "incluud/astro-agent-skills at 4b4355ecea8ef4f68c9025f3de5a73c27df59310, captured 2026-12-20",
+    "astro-docs-lookup": "incluud/astro-agent-skills at 4b4355ecea8ef4f68c9025f3de5a73c27df59310, captured 2026-12-20",
+    "astro-migrate": "incluud/astro-agent-skills at 4b4355ecea8ef4f68c9025f3de5a73c27df59310, captured 2026-12-20",
+    "lean4": "cameronfreer/lean4-skills at 3f913c66251b8712bb58e6ce83a453fa96e3f94f, skill-only package captured 2026-12-20",
+    "uv": "astral-sh/agent-plugins at 5909ea5a409ca1c5cd089c5129fcd0c3467cf67f, captured 2026-12-20",
+    "ruff": "astral-sh/agent-plugins at 5909ea5a409ca1c5cd089c5129fcd0c3467cf67f, captured 2026-12-20",
+    "ty": "astral-sh/agent-plugins at 5909ea5a409ca1c5cd089c5129fcd0c3467cf67f, captured 2026-12-20"
   },
   "files": [
+    {
+      "path": "skills/astro-add-integration/LICENSE",
+      "source_sha256": "01951fb39dcc153260e0bd7ddb757fb904d75580d07987cd697eb6f7d8df0f94",
+      "source_path": "LICENSE"
+    },
+    {
+      "path": "skills/astro-add-integration/SKILL.md",
+      "source_sha256": "241cd5b0adf5a8a5a0b4a762ebee84f5261ceb57c198315391072a3df1725d13",
+      "source_path": "skills/add-integration/SKILL.md"
+    },
+    {
+      "path": "skills/astro-best-practices/LICENSE",
+      "source_sha256": "01951fb39dcc153260e0bd7ddb757fb904d75580d07987cd697eb6f7d8df0f94",
+      "source_path": "LICENSE"
+    },
+    {
+      "path": "skills/astro-best-practices/SKILL.md",
+      "source_sha256": "63b3e2f49db8ea664c84ecd2148659b75f0a01a48f0c718f5761b9fc88e202f4",
+      "source_path": "skills/astro-best-practices/SKILL.md"
+    },
+    {
+      "path": "skills/astro-content-collection/LICENSE",
+      "source_sha256": "01951fb39dcc153260e0bd7ddb757fb904d75580d07987cd697eb6f7d8df0f94",
+      "source_path": "LICENSE"
+    },
+    {
+      "path": "skills/astro-content-collection/SKILL.md",
+      "source_sha256": "51e53ecfd058943e4b7ffef2ea0f7824986e2478cf6971ae53cf49d080f829da",
+      "source_path": "skills/content-collection/SKILL.md"
+    },
+    {
+      "path": "skills/astro-create-component/LICENSE",
+      "source_sha256": "01951fb39dcc153260e0bd7ddb757fb904d75580d07987cd697eb6f7d8df0f94",
+      "source_path": "LICENSE"
+    },
+    {
+      "path": "skills/astro-create-component/SKILL.md",
+      "source_sha256": "a4804efcd7591caa3ed930ad3d266ed4f2b8a9ce2ff7e3b3d0d9a2050eb0ddb8",
+      "source_path": "skills/create-component/SKILL.md"
+    },
+    {
+      "path": "skills/astro-docs-lookup/LICENSE",
+      "source_sha256": "01951fb39dcc153260e0bd7ddb757fb904d75580d07987cd697eb6f7d8df0f94",
+      "source_path": "LICENSE"
+    },
+    {
+      "path": "skills/astro-docs-lookup/SKILL.md",
+      "source_sha256": "f14e31fcef5924ec6af6aeac43d43fba6ef7d67e2bf8a5d626fe216867fcbda6",
+      "source_path": "skills/docs-lookup/SKILL.md"
+    },
+    {
+      "path": "skills/astro-migrate/LICENSE",
+      "source_sha256": "01951fb39dcc153260e0bd7ddb757fb904d75580d07987cd697eb6f7d8df0f94",
+      "source_path": "LICENSE"
+    },
+    {
+      "path": "skills/astro-migrate/SKILL.md",
+      "source_sha256": "c28bed4f5ce851c631e466e99723907bbcc0e5744f384f278033ba3212cb8300",
+      "source_path": "skills/migrate/SKILL.md"
+    },
     {
       "path": "skills/clickhouse-sql/SKILL.md",
       "source_sha256": "81f994cec97e15d75df2a95d58c263f817b4b518c81b0777309d20fcbb3526bb"
@@ -26,6 +97,261 @@
     {
       "path": "skills/clickhouse-sql/references/physical-access.md",
       "source_sha256": "77b8d7e0a1a192196a7ab7dd70ffc177efee6242718008324fbfcc0bb2c8cc44"
+    },
+    {
+      "path": "skills/lean4/LICENSE",
+      "source_sha256": "7f7e060f2be817f1240630dda020bb3351a75df2877ac40b3ce9205f58cb8610",
+      "source_path": "LICENSE"
+    },
+    {
+      "path": "skills/lean4/SKILL.md",
+      "source_sha256": "f6a6437fa0ecfb0c2867bed0e65026ce1e88772f15cf17fecb7c5d379e02f547",
+      "source_path": "plugins/lean4/skills/lean4/SKILL.md"
+    },
+    {
+      "path": "skills/lean4/agents/openai.yaml",
+      "source_sha256": "b52108898e27f12106f2adaece02b7b844e7108fb7a242d8cba2219e3b69d982",
+      "source_path": "plugins/lean4/skills/lean4/agents/openai.yaml"
+    },
+    {
+      "path": "skills/lean4/references/agent-workflows.md",
+      "source_sha256": "64145553ab49c99a309611acb3d88a6605334d309980efb79a844611efd91b86",
+      "source_path": "plugins/lean4/skills/lean4/references/agent-workflows.md"
+    },
+    {
+      "path": "skills/lean4/references/axiom-elimination.md",
+      "source_sha256": "fbe5297868b9a368537bc6f1ab9d78f8dfab8c316bed4ba7ea8df22ab0bc710f",
+      "source_path": "plugins/lean4/skills/lean4/references/axiom-elimination.md"
+    },
+    {
+      "path": "skills/lean4/references/calc-patterns.md",
+      "source_sha256": "5b4f5292159bc7a9fd4e28b62f0e152c54c96c7280f0e0dea7bae86bff5029e0",
+      "source_path": "plugins/lean4/skills/lean4/references/calc-patterns.md"
+    },
+    {
+      "path": "skills/lean4/references/command-examples.md",
+      "source_sha256": "33631c465f2c1738fb23f545a95ae7142f824da6188e373c3e46976c08c77cb5",
+      "source_path": "plugins/lean4/skills/lean4/references/command-examples.md"
+    },
+    {
+      "path": "skills/lean4/references/command-invocation.md",
+      "source_sha256": "17fefda57a7862d11d8bd3717f90e7831fd41c511bf2ffe32adab1ff3f298a19",
+      "source_path": "plugins/lean4/skills/lean4/references/command-invocation.md"
+    },
+    {
+      "path": "skills/lean4/references/compilation-errors.md",
+      "source_sha256": "fbd332e1c7785930a0c2882ab4560860367d5f45b6b6ff69a404d9e013831c8f",
+      "source_path": "plugins/lean4/skills/lean4/references/compilation-errors.md"
+    },
+    {
+      "path": "skills/lean4/references/compiler-guided-repair.md",
+      "source_sha256": "70fcedd8f78f9878219bde670a5371496567e6c6baea6e5c45bca0ceda069d1c",
+      "source_path": "plugins/lean4/skills/lean4/references/compiler-guided-repair.md"
+    },
+    {
+      "path": "skills/lean4/references/compiler-internals.md",
+      "source_sha256": "05684adb010b6162d685f82b6a9da7f7715a4ec29bf81c8e4a8911766f9b9c86",
+      "source_path": "plugins/lean4/skills/lean4/references/compiler-internals.md"
+    },
+    {
+      "path": "skills/lean4/references/cycle-engine.md",
+      "source_sha256": "4c6648baa9b52f76f609a65eb1b9b93d7517362d7015ab0ecb1e7e5b375938ca",
+      "source_path": "plugins/lean4/skills/lean4/references/cycle-engine.md"
+    },
+    {
+      "path": "skills/lean4/references/disprove-engine.md",
+      "source_sha256": "eab1c6340afcfd00e65896db07a285f110b0747edfa0b38167c5839089ced0da",
+      "source_path": "plugins/lean4/skills/lean4/references/disprove-engine.md"
+    },
+    {
+      "path": "skills/lean4/references/domain-patterns.md",
+      "source_sha256": "3344b7e6e47b17a86ca116b194372275b6d24467b44a486eaae67bb921532246",
+      "source_path": "plugins/lean4/skills/lean4/references/domain-patterns.md"
+    },
+    {
+      "path": "skills/lean4/references/ffi-interop.md",
+      "source_sha256": "e11b3a59e071a4098a278ac7e5b1b0dd8e105dbecd1c8c5ebcf2da0cdefddb24",
+      "source_path": "plugins/lean4/skills/lean4/references/ffi-interop.md"
+    },
+    {
+      "path": "skills/lean4/references/grind-tactic.md",
+      "source_sha256": "68fe409f7b5b65ed7a23f8e2aa8783ae78ef143f16b13f026b728260df63f11a",
+      "source_path": "plugins/lean4/skills/lean4/references/grind-tactic.md"
+    },
+    {
+      "path": "skills/lean4/references/handoff-contract.md",
+      "source_sha256": "8d9d47dda7effccc7298e3780899f74a5e94d24a292684e085b5ee3c3d2b42ac",
+      "source_path": "plugins/lean4/skills/lean4/references/handoff-contract.md"
+    },
+    {
+      "path": "skills/lean4/references/instance-pollution.md",
+      "source_sha256": "87b0512bc9aac9be37aa797ef59e0f58eeb59e45b4f44504d1d6e9229166c86a",
+      "source_path": "plugins/lean4/skills/lean4/references/instance-pollution.md"
+    },
+    {
+      "path": "skills/lean4/references/json-patterns.md",
+      "source_sha256": "7e3478e4c899015b35e2db8f92bbbcfca90490f8b09264d675fd3d986a4911ff",
+      "source_path": "plugins/lean4/skills/lean4/references/json-patterns.md"
+    },
+    {
+      "path": "skills/lean4/references/lean-lsp-server.md",
+      "source_sha256": "6c8bd28d9c1c798c16c9ea12fc0776feda520e3abb392cb56a2b2359a80d81f8",
+      "source_path": "plugins/lean4/skills/lean4/references/lean-lsp-server.md"
+    },
+    {
+      "path": "skills/lean4/references/lean-lsp-tools-api.md",
+      "source_sha256": "9317b7848327f925f6ab57a12bd3d1148f61200fe9551627f9fc6191fe0296a5",
+      "source_path": "plugins/lean4/skills/lean4/references/lean-lsp-tools-api.md"
+    },
+    {
+      "path": "skills/lean4/references/lean-phrasebook.md",
+      "source_sha256": "3eea4eff96e6b5089c5c084c6baed8932cb889188d6d70dce0f6620ceef0ac99",
+      "source_path": "plugins/lean4/skills/lean4/references/lean-phrasebook.md"
+    },
+    {
+      "path": "skills/lean4/references/lean4-custom-syntax.md",
+      "source_sha256": "0ce024c34bc085f74a7c53da7c2f3e66849a2eb42930fc11100bf0ec7b6b5cfe",
+      "source_path": "plugins/lean4/skills/lean4/references/lean4-custom-syntax.md"
+    },
+    {
+      "path": "skills/lean4/references/lean4-review-input-schema.json",
+      "source_sha256": "48c7f0196d40dafbf1fe41b476d3fb06c7504027b190637099402caf906ab1b6",
+      "source_path": "plugins/lean4/skills/lean4/references/lean4-review-input-schema.json"
+    },
+    {
+      "path": "skills/lean4/references/lean4-review-schema.json",
+      "source_sha256": "6b3294696700e051c3b2df0112fe3ff88b2ab16fa0a2d4f7c78f13b1acf8ff4b",
+      "source_path": "plugins/lean4/skills/lean4/references/lean4-review-schema.json"
+    },
+    {
+      "path": "skills/lean4/references/learn-pathways.md",
+      "source_sha256": "75401142a219d561b9746329de8ce64907ad4bb3446df3f746a95f4ed7f4ff14",
+      "source_path": "plugins/lean4/skills/lean4/references/learn-pathways.md"
+    },
+    {
+      "path": "skills/lean4/references/linter-authoring.md",
+      "source_sha256": "4c3ab300be03e08c0387006e50a93e6d606d24cb8a8d4b2ba368fc21dca0e49a",
+      "source_path": "plugins/lean4/skills/lean4/references/linter-authoring.md"
+    },
+    {
+      "path": "skills/lean4/references/mathlib-guide.md",
+      "source_sha256": "c5196993741db951a70925975be9d377feb12ceb20df3c76da6550e92b52583a",
+      "source_path": "plugins/lean4/skills/lean4/references/mathlib-guide.md"
+    },
+    {
+      "path": "skills/lean4/references/mathlib-review-taxonomy.md",
+      "source_sha256": "84b7d09f038335038a77ad732176bb5550ab2b3c3868c1fc62fa2af3668e102a",
+      "source_path": "plugins/lean4/skills/lean4/references/mathlib-review-taxonomy.md"
+    },
+    {
+      "path": "skills/lean4/references/mathlib-style.md",
+      "source_sha256": "da5a5671a014ed859bf5f38c94d70447b9c7d04810ae4b5b535a008f065cc38a",
+      "source_path": "plugins/lean4/skills/lean4/references/mathlib-style.md"
+    },
+    {
+      "path": "skills/lean4/references/measure-theory.md",
+      "source_sha256": "a655c6df6322ec8ebd80e41cb0e1742b9fbba47840a963145595d1f2f6742522",
+      "source_path": "plugins/lean4/skills/lean4/references/measure-theory.md"
+    },
+    {
+      "path": "skills/lean4/references/metaprogramming-patterns.md",
+      "source_sha256": "832fba991a130feb5324c0fcc520d88ada7dc4889a1842d9bef367c5ef27990c",
+      "source_path": "plugins/lean4/skills/lean4/references/metaprogramming-patterns.md"
+    },
+    {
+      "path": "skills/lean4/references/performance-optimization.md",
+      "source_sha256": "18f7ad6ead946a370997c0ab03423c00f69be71825e2f49b490e3805558129c0",
+      "source_path": "plugins/lean4/skills/lean4/references/performance-optimization.md"
+    },
+    {
+      "path": "skills/lean4/references/profiling-workflows.md",
+      "source_sha256": "e50def1859c7ab79b9f9ea6d73ad232da70d29876080eae28d7990a1b5f929c1",
+      "source_path": "plugins/lean4/skills/lean4/references/profiling-workflows.md"
+    },
+    {
+      "path": "skills/lean4/references/project-context.md",
+      "source_sha256": "b4740743671bbe9bb2065d06558009c742c11b88cb7169193bfe9ff09d572934",
+      "source_path": "plugins/lean4/skills/lean4/references/project-context.md"
+    },
+    {
+      "path": "skills/lean4/references/proof-golfing-patterns.md",
+      "source_sha256": "bcd76e6aee891500499ad0e552dd2e72daeabbaa6505db05aca00a629b630855",
+      "source_path": "plugins/lean4/skills/lean4/references/proof-golfing-patterns.md"
+    },
+    {
+      "path": "skills/lean4/references/proof-golfing.md",
+      "source_sha256": "4b0d54a1415002685a7e5defbf142d10c1e51f00f8732fded56602389122845e",
+      "source_path": "plugins/lean4/skills/lean4/references/proof-golfing.md"
+    },
+    {
+      "path": "skills/lean4/references/proof-refactoring.md",
+      "source_sha256": "94729eafa81f873172d0f98b1dd204902a33b4d14991e9250fff8d040b7be6f7",
+      "source_path": "plugins/lean4/skills/lean4/references/proof-refactoring.md"
+    },
+    {
+      "path": "skills/lean4/references/proof-simplification.md",
+      "source_sha256": "8a5aac3b5756d676eebed5dd8f48d3ee9e39e81a3e88f476d6433595925f83c4",
+      "source_path": "plugins/lean4/skills/lean4/references/proof-simplification.md"
+    },
+    {
+      "path": "skills/lean4/references/proof-templates.md",
+      "source_sha256": "68806d47fc120afa312aef2a9f49d60cb58871f855474d4b57b978fd338f45b5",
+      "source_path": "plugins/lean4/skills/lean4/references/proof-templates.md"
+    },
+    {
+      "path": "skills/lean4/references/review-hook-schema.md",
+      "source_sha256": "df353b93f30e9d340d5237be50d91250be26fc1ec6b6873dd0f726e399e710b5",
+      "source_path": "plugins/lean4/skills/lean4/references/review-hook-schema.md"
+    },
+    {
+      "path": "skills/lean4/references/run-store.md",
+      "source_sha256": "cd3d7a26bef6429fab7de752e9adec43cb08fab5455cb188b3ce8f7cbdec26be",
+      "source_path": "plugins/lean4/skills/lean4/references/run-store.md"
+    },
+    {
+      "path": "skills/lean4/references/scaffold-dsl.md",
+      "source_sha256": "7aa9b5c3318b5df93b8a58784da61364e0d47586edfe1ca199436f7b91bac3ae",
+      "source_path": "plugins/lean4/skills/lean4/references/scaffold-dsl.md"
+    },
+    {
+      "path": "skills/lean4/references/simp-reference.md",
+      "source_sha256": "1b3566f62813460fc834e64fdf43e171cf49a041e514d44a73d41b0133f9b63a",
+      "source_path": "plugins/lean4/skills/lean4/references/simp-reference.md"
+    },
+    {
+      "path": "skills/lean4/references/sorry-filling.md",
+      "source_sha256": "a10b3248cbcf90ba4d33e2c5bae99f1e18273824a55adb40da3ad17ce191c4ba",
+      "source_path": "plugins/lean4/skills/lean4/references/sorry-filling.md"
+    },
+    {
+      "path": "skills/lean4/references/subagent-workflows.md",
+      "source_sha256": "4ad467124f8f17569966f86787eacab8d7585f21440d607157366a358a50e29b",
+      "source_path": "plugins/lean4/skills/lean4/references/subagent-workflows.md"
+    },
+    {
+      "path": "skills/lean4/references/tactic-patterns.md",
+      "source_sha256": "277c90d00a0d2be45717e8bc5c7912865108bb97532af35e3519dd53351d9d5d",
+      "source_path": "plugins/lean4/skills/lean4/references/tactic-patterns.md"
+    },
+    {
+      "path": "skills/lean4/references/tactics-reference.md",
+      "source_sha256": "920473a9099dc34a524b136b48df116f0613cf80a9aadeb3118b7c4deaf19f18",
+      "source_path": "plugins/lean4/skills/lean4/references/tactics-reference.md"
+    },
+    {
+      "path": "skills/lean4/references/verso-docs.md",
+      "source_sha256": "9273d3ae1b456d259667ffdc62a123a5069b1f6a6ff226dc0be347c8b592450f",
+      "source_path": "plugins/lean4/skills/lean4/references/verso-docs.md"
+    },
+    {
+      "path": "skills/ruff/LICENSE",
+      "source_sha256": "1cc45f0d9906624c92d834f7890c75f1f6fc6e5216743a8a26cb089dd0ca72b3",
+      "source_path": "LICENSE-MIT"
+    },
+    {
+      "path": "skills/ruff/SKILL.md",
+      "source_sha256": "91884ebbdcb2f2cb408351593442d2646277ee978a5a170ea842bebbc3acf702",
+      "source_path": "plugins/astral/skills/ruff/SKILL.md"
     },
     {
       "path": "skills/rust-discipline/SKILL.md",
@@ -1118,13 +1444,53 @@
     {
       "path": "skills/rust-skills/rules/unsafe-send-sync-manual.md",
       "source_sha256": "106ca8ba1843ec8dfe9658c5db41fd99d106bcf2b8b4ece41e8db1dd347372f2"
+    },
+    {
+      "path": "skills/solid-2/LICENSE",
+      "source_sha256": "59a76ed2f4a3ebe8d20a58869ef9c09420f796aa179420c8fb916f5557defc9b",
+      "source_path": "LICENSE"
+    },
+    {
+      "path": "skills/solid-2/SKILL.md",
+      "source_sha256": "3d88de2205c58306f0f7554facac9f7e7c76e918b113baa6ea39a673126b101b",
+      "source_path": "skills/solid-2.0/SKILL.md"
+    },
+    {
+      "path": "skills/ty/LICENSE",
+      "source_sha256": "1cc45f0d9906624c92d834f7890c75f1f6fc6e5216743a8a26cb089dd0ca72b3",
+      "source_path": "LICENSE-MIT"
+    },
+    {
+      "path": "skills/ty/SKILL.md",
+      "source_sha256": "80b3c75bd0d8da23d13ff337353516841bd65f270b0b8e3a8f05434de2e57afb",
+      "source_path": "plugins/astral/skills/ty/SKILL.md"
+    },
+    {
+      "path": "skills/uv/LICENSE",
+      "source_sha256": "1cc45f0d9906624c92d834f7890c75f1f6fc6e5216743a8a26cb089dd0ca72b3",
+      "source_path": "LICENSE-MIT"
+    },
+    {
+      "path": "skills/uv/SKILL.md",
+      "source_sha256": "96dcc38d6dd80deb2f54ee82a3a15987d6441cdb234452fbc4d43499c3461287",
+      "source_path": "plugins/astral/skills/uv/SKILL.md"
     }
   ],
   "modified": [
+    "skills/astro-add-integration/SKILL.md",
+    "skills/astro-best-practices/SKILL.md",
+    "skills/astro-content-collection/SKILL.md",
+    "skills/astro-create-component/SKILL.md",
+    "skills/astro-docs-lookup/SKILL.md",
+    "skills/astro-migrate/SKILL.md",
     "skills/clickhouse-sql/SKILL.md",
     "skills/clickhouse-sql/references/correctness.md",
     "skills/clickhouse-sql/references/measurement.md",
     "skills/clickhouse-sql/references/physical-access.md",
+    "skills/lean4/SKILL.md",
+    "skills/lean4/references/mathlib-guide.md",
+    "skills/lean4/references/mathlib-review-taxonomy.md",
+    "skills/ruff/SKILL.md",
     "skills/rust-discipline/SKILL.md",
     "skills/rust-skills/LICENSE",
     "skills/rust-skills/SKILL.md",
@@ -1261,7 +1627,10 @@
     "skills/rust-skills/rules/type-result-fallible.md",
     "skills/rust-skills/rules/unsafe-extern-block.md",
     "skills/rust-skills/rules/unsafe-minimize-scope.md",
-    "skills/rust-skills/rules/unsafe-miri-ci.md"
+    "skills/rust-skills/rules/unsafe-miri-ci.md",
+    "skills/solid-2/SKILL.md",
+    "skills/ty/SKILL.md",
+    "skills/uv/SKILL.md"
   ],
   "omitted": [
     "skills/rust-discipline/references/resource-lifetimes.md"

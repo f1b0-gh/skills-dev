@@ -1,0 +1,3 @@
+interface:
+  display_name: "Astro integrations"
+  short_description: "Configure Astro integrations and deployment adapters"

@@ -1,19 +1,38 @@
 # skills-dev
 
-Install the Rust and ClickHouse skills directly from this repository. Each skill
-includes its instructions, references and validation examples. Pin the source
-commit when two developers or CI jobs need the same rules. [License](LICENSE)
+Install individual development skills from this repository. Pin the source
+commit when two developers or CI jobs need the same rules. See the [license](LICENSE)
+and [source notes](PROVENANCE.md).
 
 | Skill | Purpose |
 |---|---|
 | [rust-discipline](skills/rust-discipline/SKILL.md) | Strict production defaults: safe Rust, typed failures, bounded ownership, focused validation |
 | [rust-skills](skills/rust-skills/SKILL.md) | Selective access to 265 Rust rules and memory/concurrency review guidance |
 | [clickhouse-sql](skills/clickhouse-sql/SKILL.md) | Query correctness, physical access, workload measurement and scoped optimization |
+| [astrok](skills/astrok/SKILL.md) | Publish OKF sources, check reader editions and trace graph evidence |
+| [solid-2](skills/solid-2/SKILL.md) | Review Solid 2 reactivity, hydration and migrations |
+| [astro-best-practices](skills/astro-best-practices/SKILL.md) | Review Astro site architecture, performance and accessibility |
+| [astro-create-component](skills/astro-create-component/SKILL.md) | Build components, layouts, pages and islands |
+| [astro-content-collection](skills/astro-content-collection/SKILL.md) | Define loaders, validate entries and generate matching routes |
+| [astro-add-integration](skills/astro-add-integration/SKILL.md) | Configure Astro integrations and deployment adapters |
+| [astro-migrate](skills/astro-migrate/SKILL.md) | Migrate sites and qualify Astro upgrades |
+| [astro-docs-lookup](skills/astro-docs-lookup/SKILL.md) | Verify version-sensitive Astro behavior |
+| [python](skills/python/SKILL.md) | Review Python applications, typed data, packaging and CLI tests |
+| [uv](skills/uv/SKILL.md) | Manage Python project environments, locks and tools |
+| [ruff](skills/ruff/SKILL.md) | Lint and format Python and assess proposed changes |
+| [ty](skills/ty/SKILL.md) | Check Python types and review diagnostic rules |
+| [lean4](skills/lean4/SKILL.md) | Develop and review Lean 4 proofs and search mathlib |
 
 Use **rust-discipline** as the policy entry point for our Rust projects, with
 **rust-skills** as its reference library. Imported examples never override a
 consumer's explicit constraints. ClickHouse guidance scales from a short SQL
 explanation to a measured optimization review.
+
+Start with **astrok** for OKF publishing and graph work. Add the relevant Astro
+guide for framework tasks and **solid-2** for reactive controls. For Python, use
+the application guide and select only the tools used by the project.
+The **lean4** package follows the upstream skill-only installation. The skills
+leave compilers, language servers, hooks and plugin registration to the host.
 
 ## Use the skills
 
@@ -40,6 +59,11 @@ example, adapt these paths to the consuming project's checkout:
 For Rust implementation and review, read ../skills-dev/skills/rust-discipline/SKILL.md,
 then the relevant references in ../skills-dev/skills/rust-skills/.
 For ClickHouse SQL, read ../skills-dev/skills/clickhouse-sql/SKILL.md.
+For Astrok, read ../skills-dev/skills/astrok/SKILL.md.
+For Solid 2, read ../skills-dev/skills/solid-2/SKILL.md.
+For Astro, start with ../skills-dev/skills/astro-best-practices/SKILL.md.
+For Python, read ../skills-dev/skills/python/SKILL.md.
+For Lean 4, read ../skills-dev/skills/lean4/SKILL.md.
 Project-specific commands, targets and contracts remain in this project's instructions.
 ```
 
@@ -48,6 +72,10 @@ Example requests:
 - “Use rust-discipline to review this parser's errors and cancellation behavior.”
 - “Use rust-skills to inspect whether this queue really bounds retained memory.”
 - “Use clickhouse-sql to check this rewrite before accepting its benchmark claim.”
+- “Use astrok to explain which source supports this inverse relationship.”
+- “Use astro-content-collection to check draft handling on nested routes.”
+- “Use python to check how my CLI handles false, missing and malformed inputs.”
+- “Use lean4 to resolve this goal and check the theorem’s axioms.”
 
 Pin a commit for reproducible use. Update deliberately after reviewing changes;
 this repository does not modify consuming repositories or installed skills.

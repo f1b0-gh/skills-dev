@@ -1,8 +1,46 @@
 # Provenance and licensing
 
 The skills, references and repository additions are licensed under MIT.
-Imported Rust reference material retains its upstream copyright notice, alongside
-the notice for local contributions.
+Each imported skill preserves its upstream MIT notice. The original snapshot
+date in [imports.json](provenance/imports.json) applies to the initial collection.
+Later entries carry capture dates in `sources` and original paths in `source_path`.
+Source hashes cover the bytes before adaptation. UI metadata created locally
+is outside the upstream inventory.
+
+## Web and publishing
+
+- [Solid 2.0.5](https://registry.npmjs.org/solid-js/-/solid-js-2.0.5.tgz)
+  supplies `skills/solid-2.0/SKILL.md` and the MIT license. The installed files
+  matched the integrity-checked npm archive. The portable name `solid-2` follows
+  the collection’s skill naming rules. The entry explains how to prefer the
+  consuming project’s own version and optional references.
+- The [six Astro skills](https://github.com/incluud/astro-agent-skills/tree/4b4355ecea8ef4f68c9025f3de5a73c27df59310/skills)
+  retain their MIT license in each package. Names are scoped to Astro. The
+  adaptations cover version checks, redacted diagnostic queries, integration
+  setup and consistent handling of drafts in static paths and listings.
+- [Astrok](skills/astrok/SKILL.md) is a locally written consumer guide.
+  Its examples target [Astrok 0.2.0-beta.1](https://github.com/f1b0-gh/astrok/tree/v0.2.0-beta.1).
+  It covers a plain static reader, audience-specific publication checks and
+  the distinction between semantic and structural paths. The disclosure checks
+  describe application responsibilities.
+
+## Python
+
+The [Python application guide](skills/python/SKILL.md) is original material.
+Its Pydantic example is conditional on the consuming project using that library.
+The separate [Astral skills](https://github.com/astral-sh/agent-plugins/tree/5909ea5a409ca1c5cd089c5129fcd0c3467cf67f/plugins/astral/skills)
+come from the uv, Ruff and ty packages under their MIT option. Their entry
+points respect configured project tooling and qualify version-dependent commands.
+The standalone ty package leaves editor setup to the consumer.
+
+## Lean 4
+
+The [skill-only distribution](https://github.com/cameronfreer/lean4-skills/tree/3f913c66251b8712bb58e6ce83a453fa96e3f94f/plugins/lean4/skills/lean4)
+includes the upstream entry, UI metadata and all references, plus the repository’s
+MIT license. The adapted entry explains how to work with a local Lean toolchain
+and omits the optional contribution prompts. Links in two references to command
+files outside the package point to the source revision. The plugin runtime,
+command registration and hooks remain upstream.
 
 ## Rust reference
 

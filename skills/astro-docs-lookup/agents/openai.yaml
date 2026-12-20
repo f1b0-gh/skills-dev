@@ -1,0 +1,3 @@
+interface:
+  display_name: "Astro documentation"
+  short_description: "Resolve version-sensitive questions using Astro sources"
