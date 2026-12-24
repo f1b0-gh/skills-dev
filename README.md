@@ -1,11 +1,37 @@
 # skills-dev
 
-Install individual development skills from this repository. Pin the source
-commit when two developers or CI jobs need the same rules. See the [license](LICENSE)
-and [source notes](PROVENANCE.md).
+When a team works on several projects, it can end up explaining the same
+rules to an AI coding assistant over and over. **skills-dev** collects those
+instructions in short guides called *skills*. Teams can share a guide across
+projects and keep each project's own rules alongside its code.
+
+The assistant reads the `SKILL.md` file for the task and follows links to
+more detail as needed. For example, the [README guide](skills/project-readme/SKILL.md)
+asks the assistant to trace one real example through a project. That gives
+newcomers a way to understand the idea and specialists a way to check a claim
+against the code or tests.
+
+## Try a README review
+
+From the root of this repository, ask an assistant that can read local files
+to review the collection itself.
+
+> Read `skills/project-readme/SKILL.md` and review `README.md` without editing
+> it. What problem does the collection solve? How does an assistant use a
+> skill? What can a team verify before adopting one? Point to the passages
+> that answer each question and flag any gaps.
+
+The review should distinguish the checks you can run on a skill from the
+judgment needed to assess its advice. For example, the [validator](scripts/validate.py)
+can catch a broken local link, while a trial review shows whether the guide
+helps the assistant spot a misleading claim. See [validation](#validate-changes)
+for the checks and their limits.
+
+## Choose a skill
 
 | Skill | Purpose |
 |---|---|
+| [project-readme](skills/project-readme/SKILL.md) | Explain why a project exists and how it works, with enough detail for specialists to judge fit |
 | [rust-discipline](skills/rust-discipline/SKILL.md) | Strict production defaults: safe Rust, typed failures, bounded ownership, focused validation |
 | [rust-skills](skills/rust-skills/SKILL.md) | Selective access to 265 Rust rules and memory/concurrency review guidance |
 | [clickhouse-sql](skills/clickhouse-sql/SKILL.md) | Query correctness, physical access, workload measurement and scoped optimization |
@@ -36,7 +62,8 @@ leave compilers, language servers, hooks and plugin registration to the host.
 
 ## Use the skills
 
-Clone the repository:
+Clone the repository and pin a commit when two developers or CI jobs need
+the same rules.
 
 ```sh
 git clone https://github.com/f1b0-gh/skills-dev.git
@@ -58,6 +85,7 @@ example, adapt these paths to the consuming project's checkout:
 ```text
 For Rust implementation and review, read ../skills-dev/skills/rust-discipline/SKILL.md,
 then the relevant references in ../skills-dev/skills/rust-skills/.
+For project READMEs, read ../skills-dev/skills/project-readme/SKILL.md.
 For ClickHouse SQL, read ../skills-dev/skills/clickhouse-sql/SKILL.md.
 For Astrok, read ../skills-dev/skills/astrok/SKILL.md.
 For Solid 2, read ../skills-dev/skills/solid-2/SKILL.md.
@@ -77,8 +105,9 @@ Example requests:
 - “Use python to check how my CLI handles false, missing and malformed inputs.”
 - “Use lean4 to resolve this goal and check the theorem’s axioms.”
 
-Pin a commit for reproducible use. Update deliberately after reviewing changes;
-this repository does not modify consuming repositories or installed skills.
+Installed copies stay at the version you chose until you update them.
+Review changes before updating. See the [license](LICENSE) and
+[source notes](PROVENANCE.md).
 
 ## Validate changes
 
