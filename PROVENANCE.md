@@ -7,6 +7,11 @@ Later entries carry capture dates in `sources` and original paths in `source_pat
 Source hashes cover the bytes before adaptation. UI metadata created locally
 is outside the upstream inventory.
 
+## Project documentation
+
+The [project README guide](skills/project-readme/SKILL.md) is original material.
+Its photo comparison tool is a fictional example.
+
 ## Web and publishing
 
 - [Solid 2.0.5](https://registry.npmjs.org/solid-js/-/solid-js-2.0.5.tgz)
